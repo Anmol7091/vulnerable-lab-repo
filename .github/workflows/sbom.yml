@@ -1,0 +1,26 @@
+name: AccuKnox SBOM Scan
+
+on:
+  push:
+    branches:
+      - sheetjs-fixed-0.20.3
+      - sheetjs-vuln-0.18.5
+  workflow_dispatch:
+
+jobs:
+  sbom-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v5
+
+      - name: Run AccuKnox SBOM Scan
+        uses: accuknox/xbom-action@2.0
+        with:
+          bom-type:           sbom
+          path:               "."
+          token:              ${{ secrets.ACCUKNOX_TOKEN }}
+          endpoint:           ${{ secrets.ACCUKNOX_ENDPOINT }}
+          label:              testsbomfix
+          project-name:       TESTSBOMFIX
+          project-classifier: application
