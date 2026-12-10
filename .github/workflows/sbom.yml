@@ -22,5 +22,5 @@ jobs:
           token:              ${{ secrets.ACCUKNOX_TOKEN }}
           endpoint:           ${{ secrets.ACCUKNOX_ENDPOINT }}
           label:              testsbomfix
-          project-name:       TESTSBOMFIX
+          project-name:       TESTSBOMFIX-fixed
           project-classifier: application
