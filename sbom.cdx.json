@@ -1,0 +1,23 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": { "type": "application", "name": "sheetjs-fp-test", "version": "1.0.0", "bom-ref": "pkg:npm/sheetjs-fp-test@1.0.0", "purl": "pkg:npm/sheetjs-fp-test@1.0.0" }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "xlsx",
+      "version": "0.20.3",
+      "bom-ref": "pkg:npm/xlsx@0.20.3",
+      "purl": "pkg:npm/xlsx@0.20.3",
+      "licenses": [{ "license": { "id": "Apache-2.0" } }],
+      "externalReferences": [{ "type": "distribution", "url": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz" }]
+    }
+  ],
+  "dependencies": [
+    { "ref": "pkg:npm/sheetjs-fp-test@1.0.0", "dependsOn": ["pkg:npm/xlsx@0.20.3"] },
+    { "ref": "pkg:npm/xlsx@0.20.3", "dependsOn": [] }
+  ]
+}
