@@ -1,4 +1,4 @@
-name: AccuKnox SBOM Scan
+name: AccuKnox SBOM Sca
 
 on:
   push:
